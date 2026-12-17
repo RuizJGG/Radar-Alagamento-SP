@@ -17,8 +17,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout do repositório
-        uses: actions/checkout@v4
+      - name: Checkout do repositório (compatível com sha256)
+        run: |
+          git clone --branch "${GITHUB_REF_NAME}" --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
 
       - name: Configurar Python
         uses: actions/setup-python@v5
