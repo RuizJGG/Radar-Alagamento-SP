@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T01:31:32.819797+00:00",
-  "generated_at_brt": "16/12/2026 22:31",
-  "generated_at_brt_iso": "2026-12-16T22:31:32.819797-03:00",
+  "generated_at_utc": "2026-12-17T02:52:40.334661+00:00",
+  "generated_at_brt": "16/12/2026 23:52",
+  "generated_at_brt_iso": "2026-12-16T23:52:40.334661-03:00",
   "risk": {
     "level": "vermelho",
     "label": "Alerta",
-    "summary": "11 pontos intransitáveis ativos no CGE (Marginal Tietê, Zona Leste); +6 intransitável(is) em outras regiões de SP; 5 ponto(s) transitável(is) ativo(s).",
+    "summary": "5 pontos intransitáveis ativos no CGE (Marginal Tietê, Zona Leste); +3 intransitável(is) em outras regiões de SP; 4 ponto(s) transitável(is) ativo(s).",
     "reasons": [
-      "11 pontos intransitáveis ativos no CGE (Marginal Tietê, Zona Leste)",
-      "+6 intransitável(is) em outras regiões de SP",
-      "5 ponto(s) transitável(is) ativo(s)",
-      "13 rio(s) principal(is) em EMERGENCIA no SAISP"
+      "5 pontos intransitáveis ativos no CGE (Marginal Tietê, Zona Leste)",
+      "+3 intransitável(is) em outras regiões de SP",
+      "4 ponto(s) transitável(is) ativo(s)",
+      "12 rio(s) principal(is) em EMERGENCIA no SAISP"
     ],
     "metrics": {
-      "max_rain_1h_mm": 1.1,
-      "max_rain_1h_region": "Zona Leste",
-      "max_rain_3h_mm": 3.1,
+      "max_rain_1h_mm": 0.9,
+      "max_rain_1h_region": "Guarulhos",
+      "max_rain_3h_mm": 3.3,
       "max_rain_3h_region": "Guarulhos",
-      "saisp_main_river_alerts": 13
+      "saisp_main_river_alerts": 12
     }
   },
   "cge": {
@@ -26,19 +26,19 @@
     "empty_day": false,
     "counts": {
       "total_today": 80,
-      "active_total": 22,
-      "active_intransitavel": 17,
-      "active_transitavel": 5,
-      "inactive_total": 58,
-      "monitored_active_total": 14,
-      "monitored_active_intransitavel": 11,
-      "monitored_active_transitavel": 3
+      "active_total": 12,
+      "active_intransitavel": 8,
+      "active_transitavel": 4,
+      "inactive_total": 68,
+      "monitored_active_total": 7,
+      "monitored_active_intransitavel": 5,
+      "monitored_active_transitavel": 2
     },
     "official_summary": {
-      "ativos_transitaveis": 5,
-      "ativos_intransitaveis": 17,
-      "inativos_transitaveis": 25,
-      "inativos_intransitaveis": 33
+      "ativos_transitaveis": 4,
+      "ativos_intransitaveis": 8,
+      "inativos_transitaveis": 26,
+      "inativos_intransitaveis": 42
     },
     "points": [
       {
@@ -80,25 +80,6 @@
         "coord_precision": "landmark"
       },
       {
-        "id": "57f310948f",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "PC PASCOAL MARTINS",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "AV MARQ DE SAO VICENTE",
-        "inicio": "16:22",
-        "fim": "",
-        "corredor_monitorado": true,
-        "corredor_tag": "Marginal Tietê",
-        "lat": -23.521371,
-        "lon": -46.668584,
-        "coord_precision": "landmark"
-      },
-      {
         "id": "0838376749",
         "ativo": true,
         "transitavel": false,
@@ -115,63 +96,6 @@
         "corredor_tag": "Marginal Tietê",
         "lat": -23.5195,
         "lon": -46.605,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "7883f1405c",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "AV ANTARTICA",
-        "sentido": "B FUNDA/LAPA",
-        "referencia": "AV MARQ DE SAO VICENTE",
-        "inicio": "16:44",
-        "fim": "",
-        "corredor_monitorado": true,
-        "corredor_tag": "Marginal Tietê",
-        "lat": -23.521662,
-        "lon": -46.673622,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "cebc69d8eb",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "AV MARQ DE SAO VICENTE",
-        "sentido": "B FUNDA/LAPA",
-        "referencia": "R FRANCISCO LUIZ DE SOUZA JUNIOR",
-        "inicio": "17:02",
-        "fim": "",
-        "corredor_monitorado": true,
-        "corredor_tag": "Marginal Tietê",
-        "lat": -23.522005,
-        "lon": -46.674053,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "a2baa7da2c",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "AV MARQ DE SAO VICENTE",
-        "sentido": "AMBOS",
-        "referencia": "PC LUIZ CARLOS MESQUITA",
-        "inicio": "17:18",
-        "fim": "",
-        "corredor_monitorado": true,
-        "corredor_tag": "Marginal Tietê",
-        "lat": -23.520278,
-        "lon": -46.67533,
         "coord_precision": "landmark"
       },
       {
@@ -213,82 +137,6 @@
         "coord_precision": "landmark"
       },
       {
-        "id": "ee894dfa86",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "PC PASCOAL MARTINS",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "AV MARQ DE SAO VICENTE",
-        "inicio": "18:46",
-        "fim": "",
-        "corredor_monitorado": true,
-        "corredor_tag": "Marginal Tietê",
-        "lat": -23.520342,
-        "lon": -46.668002,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "83ca12fe6e",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Norte",
-        "bairro": "Vila Maria/ Vila Guilherme",
-        "via": "AV MORVAN DIAS DE FIGUEIREDO",
-        "sentido": "A SENNA/CASTELO B",
-        "referencia": "PTE PRES DUTRA",
-        "inicio": "19:40",
-        "fim": "",
-        "corredor_monitorado": true,
-        "corredor_tag": "Marginal Tietê",
-        "lat": -23.5228,
-        "lon": -46.5836,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "d182c56619",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Norte",
-        "bairro": "Casa Verde",
-        "via": "AV ANTONIO MUNHOZ BONILHA",
-        "sentido": "AMBOS",
-        "referencia": "AV NSRA DO O",
-        "inicio": "16:33",
-        "fim": "",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Norte",
-        "lat": -23.504437,
-        "lon": -46.680785,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "a94baa3d67",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "PC JACOMO ZANELA",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "VD COMEN ELIAS NAGIB BREIM",
-        "inicio": "17:03",
-        "fim": "",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.5238,
-        "lon": -46.6815,
-        "coord_precision": "landmark"
-      },
-      {
         "id": "ad990f445e",
         "ativo": true,
         "transitavel": false,
@@ -324,25 +172,6 @@
         "corredor_tag": "Centro",
         "lat": -23.5245,
         "lon": -46.6418,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "36a442763c",
-        "ativo": true,
-        "transitavel": false,
-        "status": "ativo_intransitavel",
-        "status_label": "Ativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "AV COMEN MARTINELLI",
-        "sentido": "CENTRO/BAIRRO",
-        "referencia": "342",
-        "inicio": "18:19",
-        "fim": "",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.5092,
-        "lon": -46.6762,
         "coord_precision": "landmark"
       },
       {
@@ -401,25 +230,6 @@
         "lat": -23.609,
         "lon": -46.6975,
         "coord_precision": "landmark"
-      },
-      {
-        "id": "2b762fb5db",
-        "ativo": true,
-        "transitavel": true,
-        "status": "ativo_transitavel",
-        "status_label": "Ativo Transitável",
-        "regiao": "Zona Leste",
-        "bairro": "Mooca",
-        "via": "R MARIA DOMITILA",
-        "sentido": "UNICO",
-        "referencia": "3",
-        "inicio": "18:37",
-        "fim": "",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.553,
-        "lon": -46.597,
-        "coord_precision": "subprefeitura"
       },
       {
         "id": "9ccca7daf8",
@@ -707,6 +517,25 @@
         "coord_precision": "subprefeitura"
       },
       {
+        "id": "3334f78e1e",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "PC PASCOAL MARTINS",
+        "sentido": "BAIRRO/CENTRO",
+        "referencia": "AV MARQ DE SAO VICENTE",
+        "inicio": "16:22",
+        "fim": "21:07",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.520477,
+        "lon": -46.668003,
+        "coord_precision": "landmark"
+      },
+      {
         "id": "d2a5b5f3c1",
         "ativo": false,
         "transitavel": false,
@@ -723,6 +552,25 @@
         "corredor_tag": "Marginal Tietê",
         "lat": -23.521,
         "lon": -46.6745,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "67476e80eb",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "AV ANTARTICA",
+        "sentido": "B FUNDA/LAPA",
+        "referencia": "AV MARQ DE SAO VICENTE",
+        "inicio": "16:44",
+        "fim": "20:46",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.521962,
+        "lon": -46.673967,
         "coord_precision": "landmark"
       },
       {
@@ -745,6 +593,44 @@
         "coord_precision": "subprefeitura"
       },
       {
+        "id": "da5e83eb19",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "AV MARQ DE SAO VICENTE",
+        "sentido": "B FUNDA/LAPA",
+        "referencia": "R FRANCISCO LUIZ DE SOUZA JUNIOR",
+        "inicio": "17:02",
+        "fim": "22:46",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.522072,
+        "lon": -46.674747,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "1a92030dbe",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "AV MARQ DE SAO VICENTE",
+        "sentido": "AMBOS",
+        "referencia": "PC LUIZ CARLOS MESQUITA",
+        "inicio": "17:18",
+        "fim": "21:09",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.520734,
+        "lon": -46.673433,
+        "coord_precision": "landmark"
+      },
+      {
         "id": "d159ab4f81",
         "ativo": false,
         "transitavel": false,
@@ -761,6 +647,44 @@
         "corredor_tag": "Marginal Tietê",
         "lat": -23.5198,
         "lon": -46.6095,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "c157d5f101",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "PC PASCOAL MARTINS",
+        "sentido": "BAIRRO/CENTRO",
+        "referencia": "AV MARQ DE SAO VICENTE",
+        "inicio": "18:46",
+        "fim": "21:16",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.520209,
+        "lon": -46.670183,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "87e7ef42ad",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Vila Maria/ Vila Guilherme",
+        "via": "AV MORVAN DIAS DE FIGUEIREDO",
+        "sentido": "A SENNA/CASTELO B",
+        "referencia": "PTE PRES DUTRA",
+        "inicio": "19:40",
+        "fim": "21:20",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.5228,
+        "lon": -46.5836,
         "coord_precision": "landmark"
       },
       {
@@ -1030,6 +954,44 @@
         "coord_precision": "subprefeitura"
       },
       {
+        "id": "b1b0be364a",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Casa Verde",
+        "via": "AV ANTONIO MUNHOZ BONILHA",
+        "sentido": "AMBOS",
+        "referencia": "AV NSRA DO O",
+        "inicio": "16:33",
+        "fim": "21:02",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Norte",
+        "lat": -23.50467,
+        "lon": -46.679778,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "95ba7e395e",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "PC JACOMO ZANELA",
+        "sentido": "BAIRRO/CENTRO",
+        "referencia": "VD COMEN ELIAS NAGIB BREIM",
+        "inicio": "17:03",
+        "fim": "21:09",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Oeste",
+        "lat": -23.5238,
+        "lon": -46.6815,
+        "coord_precision": "landmark"
+      },
+      {
         "id": "620a438438",
         "ativo": false,
         "transitavel": false,
@@ -1066,6 +1028,25 @@
         "lat": -23.551534,
         "lon": -46.633676,
         "coord_precision": "subprefeitura"
+      },
+      {
+        "id": "40f9479ae4",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "AV COMEN MARTINELLI",
+        "sentido": "CENTRO/BAIRRO",
+        "referencia": "342",
+        "inicio": "18:19",
+        "fim": "21:14",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Oeste",
+        "lat": -23.5092,
+        "lon": -46.6762,
+        "coord_precision": "landmark"
       },
       {
         "id": "e8787cbc12",
@@ -1334,6 +1315,25 @@
         "coord_precision": "subprefeitura"
       },
       {
+        "id": "5530bf49a9",
+        "ativo": false,
+        "transitavel": true,
+        "status": "inativo_transitavel",
+        "status_label": "Inativo Transitável",
+        "regiao": "Zona Leste",
+        "bairro": "Mooca",
+        "via": "R MARIA DOMITILA",
+        "sentido": "UNICO",
+        "referencia": "3",
+        "inicio": "18:37",
+        "fim": "21:16",
+        "corredor_monitorado": true,
+        "corredor_tag": "Zona Leste",
+        "lat": -23.553,
+        "lon": -46.597,
+        "coord_precision": "subprefeitura"
+      },
+      {
         "id": "8e6db72ffc",
         "ativo": false,
         "transitavel": true,
@@ -1570,20 +1570,16 @@
       "short_name": "Guarulhos",
       "lat": -23.4543,
       "lon": -46.5337,
-      "observed_at": "2026-12-16T22:30",
-      "temperature_c": 20.5,
-      "precip_current_15m_mm": 0.23,
-      "rain_1h_mm": 1.0,
-      "rain_3h_mm": 3.1,
+      "observed_at": "2026-12-16T23:45",
+      "temperature_c": 20.3,
+      "precip_current_15m_mm": 0.1,
+      "rain_1h_mm": 0.9,
+      "rain_3h_mm": 3.3,
       "intensity": "fraca",
-      "weather_code": 53,
-      "weather_label": "Garoa moderada",
+      "weather_code": 51,
+      "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
-        {
-          "time": "19:00",
-          "mm": 1.3
-        },
         {
           "time": "20:00",
           "mm": 0.7
@@ -1595,6 +1591,10 @@
         {
           "time": "22:00",
           "mm": 1.0
+        },
+        {
+          "time": "23:00",
+          "mm": 0.9
         }
       ]
     },
@@ -1604,20 +1604,16 @@
       "short_name": "Marginal Tietê",
       "lat": -23.5162,
       "lon": -46.629,
-      "observed_at": "2026-12-16T22:30",
-      "temperature_c": 20.6,
-      "precip_current_15m_mm": 0.18,
-      "rain_1h_mm": 0.9,
+      "observed_at": "2026-12-16T23:45",
+      "temperature_c": 20.4,
+      "precip_current_15m_mm": 0.1,
+      "rain_1h_mm": 0.7,
       "rain_3h_mm": 3.0,
       "intensity": "fraca",
-      "weather_code": 53,
-      "weather_label": "Garoa moderada",
+      "weather_code": 51,
+      "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
-        {
-          "time": "19:00",
-          "mm": 1.4
-        },
         {
           "time": "20:00",
           "mm": 0.7
@@ -1629,6 +1625,10 @@
         {
           "time": "22:00",
           "mm": 0.9
+        },
+        {
+          "time": "23:00",
+          "mm": 0.7
         }
       ]
     },
@@ -1638,20 +1638,16 @@
       "short_name": "Marginal Pinheiros",
       "lat": -23.575,
       "lon": -46.693,
-      "observed_at": "2026-12-16T22:30",
-      "temperature_c": 20.6,
-      "precip_current_15m_mm": 0.15,
-      "rain_1h_mm": 0.8,
+      "observed_at": "2026-12-16T23:45",
+      "temperature_c": 20.5,
+      "precip_current_15m_mm": 0.05,
+      "rain_1h_mm": 0.6,
       "rain_3h_mm": 2.8,
       "intensity": "fraca",
-      "weather_code": 53,
-      "weather_label": "Garoa moderada",
+      "weather_code": 51,
+      "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
-        {
-          "time": "19:00",
-          "mm": 1.0
-        },
         {
           "time": "20:00",
           "mm": 0.6
@@ -1663,6 +1659,10 @@
         {
           "time": "22:00",
           "mm": 0.8
+        },
+        {
+          "time": "23:00",
+          "mm": 0.6
         }
       ]
     },
@@ -1672,20 +1672,16 @@
       "short_name": "Zona Leste",
       "lat": -23.5405,
       "lon": -46.512,
-      "observed_at": "2026-12-16T22:30",
-      "temperature_c": 20.4,
-      "precip_current_15m_mm": 0.2,
-      "rain_1h_mm": 1.1,
-      "rain_3h_mm": 3.0,
+      "observed_at": "2026-12-16T23:45",
+      "temperature_c": 20.3,
+      "precip_current_15m_mm": 0.1,
+      "rain_1h_mm": 0.8,
+      "rain_3h_mm": 3.2,
       "intensity": "fraca",
-      "weather_code": 53,
-      "weather_label": "Garoa moderada",
+      "weather_code": 51,
+      "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
-        {
-          "time": "19:00",
-          "mm": 1.5
-        },
         {
           "time": "20:00",
           "mm": 0.6
@@ -1697,6 +1693,10 @@
         {
           "time": "22:00",
           "mm": 1.1
+        },
+        {
+          "time": "23:00",
+          "mm": 0.8
         }
       ]
     }
@@ -1753,16 +1753,6 @@
         "time_brt": "16/12 16:14",
         "timestamp_iso": "2026-12-16T16:14:57-03:00",
         "message": "Rio Tietê - Ponte da Dutra - São Paulo passou do estado de ALERTA para EMERGENCIA"
-      },
-      {
-        "station_code": "JDGUARACY",
-        "station_name": "Rio Tietê - Jd. Guaracy / Guarulhos",
-        "level": "EMERGENCIA",
-        "severity": 3,
-        "main_basin_river": true,
-        "time_brt": "16/12 05:01",
-        "timestamp_iso": "2026-12-16T05:01:51-03:00",
-        "message": "Rio Tietê - Jd. Guaracy / Guarulhos recuou para o estado de EMERGENCIA."
       },
       {
         "station_code": "PENHA/JUS",
@@ -2055,56 +2045,56 @@
         "message": "Posto Córrego Perus - Pç Inácio Dias (PMSP/PR-02) - São Paulo entrou em estado de ATENCAO as 09:40"
       }
     ],
-    "main_river_critical_count": 13,
-    "returned_to_normal_count": 9
+    "main_river_critical_count": 12,
+    "returned_to_normal_count": 10
   },
   "radar": {
     "host": "https://tilecache.rainviewer.com",
-    "generated": 1797471024,
+    "generated": 1797475822,
     "max_native_zoom": 7,
     "color_scheme": 2,
     "latest_frame": {
-      "time": 1797471000,
-      "time_brt": "22:30",
-      "path": "/v2/radar/447f91877162",
-      "tile_url": "https://tilecache.rainviewer.com/v2/radar/447f91877162/256/{z}/{x}/{y}/2/1_1.png"
+      "time": 1797475800,
+      "time_brt": "23:50",
+      "path": "/v2/radar/2c3f983cd15d",
+      "tile_url": "https://tilecache.rainviewer.com/v2/radar/2c3f983cd15d/256/{z}/{x}/{y}/2/1_1.png"
     },
     "frames": [
       {
-        "time": 1797468000,
-        "time_brt": "21:40",
-        "path": "/v2/radar/23eceb85e2a6",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/23eceb85e2a6/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797472800,
+        "time_brt": "23:00",
+        "path": "/v2/radar/96532e9e0883",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/96532e9e0883/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797468600,
-        "time_brt": "21:50",
-        "path": "/v2/radar/c93be24326ab",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/c93be24326ab/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797473400,
+        "time_brt": "23:10",
+        "path": "/v2/radar/b1b219eb1c5a",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/b1b219eb1c5a/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797469200,
-        "time_brt": "22:00",
-        "path": "/v2/radar/41c97173a78b",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/41c97173a78b/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797474000,
+        "time_brt": "23:20",
+        "path": "/v2/radar/8cdb8c8b6a60",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/8cdb8c8b6a60/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797469800,
-        "time_brt": "22:10",
-        "path": "/v2/radar/ce4179d75f61",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/ce4179d75f61/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797474600,
+        "time_brt": "23:30",
+        "path": "/v2/radar/77a8b17021de",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/77a8b17021de/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797470400,
-        "time_brt": "22:20",
-        "path": "/v2/radar/ee83b7789833",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/ee83b7789833/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797475200,
+        "time_brt": "23:40",
+        "path": "/v2/radar/e8b400abe2ca",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/e8b400abe2ca/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797471000,
-        "time_brt": "22:30",
-        "path": "/v2/radar/447f91877162",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/447f91877162/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797475800,
+        "time_brt": "23:50",
+        "path": "/v2/radar/2c3f983cd15d",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/2c3f983cd15d/256/{z}/{x}/{y}/2/1_1.png"
       }
     ]
   },
@@ -2112,25 +2102,25 @@
     "cge_sp": {
       "ok": true,
       "url": "https://www.cgesp.org/v3/alagamentos.jsp",
-      "checked_at_utc": "2026-12-17T01:31:32.819797+00:00",
-      "note": "22 ativo(s), 80 registro(s) hoje"
+      "checked_at_utc": "2026-12-17T02:52:40.334661+00:00",
+      "note": "12 ativo(s), 80 registro(s) hoje"
     },
     "open_meteo": {
       "ok": true,
       "url": "https://api.open-meteo.com/v1/forecast",
-      "checked_at_utc": "2026-12-17T01:31:32.819797+00:00",
+      "checked_at_utc": "2026-12-17T02:52:40.334661+00:00",
       "note": "4 regiões coletadas (fonte primária de chuva)"
     },
     "saisp": {
       "ok": true,
       "url": "https://www.saisp.br/geral/avisos.jsp",
-      "checked_at_utc": "2026-12-17T01:31:32.819797+00:00",
-      "note": "35 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
+      "checked_at_utc": "2026-12-17T02:52:40.334661+00:00",
+      "note": "34 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
     },
     "rainviewer": {
       "ok": true,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
-      "checked_at_utc": "2026-12-17T01:31:32.819797+00:00",
+      "checked_at_utc": "2026-12-17T02:52:40.334661+00:00",
       "note": "6 frame(s) de radar disponíveis (maxNativeZoom=7)"
     }
   }
