@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Monitor público e gratuito de alagamentos e chuvas em tempo real em São Paulo (Marginais Tietê/Pinheiros, Zona Leste e eixo Guarulhos–SP)." />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Monitor de Alagamentos SP — Tempo Real</title>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Banner principal de status -->
+  <header id="status-banner" class="status-banner status-loading" role="banner">
+    <div class="container">
+      <div class="banner-top">
+        <div class="brand-wrap">
+          <span class="status-dot" aria-hidden="true"></span>
+          <div>
+            <p class="eyebrow">RMSP • Marginais, Zona Leste e Guarulhos</p>
+            <h1 class="site-title">Monitor de Alagamentos SP</h1>
+          </div>
+        </div>
+        <div class="update-meta">
+          <span id="risk-badge" class="risk-badge">Carregando...</span>
+          <button id="btn-refresh" class="btn-ghost" type="button" title="Recarregar dados">
+            ↻ Atualizar
+          </button>
+        </div>
+      </div>
+
+      <p id="risk-summary" class="risk-summary">
+        Carregando dados mais recentes do CGE-SP, Open-Meteo, SAISP e RainViewer...
+      </p>
+
+      <div class="banner-bottom">
+        <div class="kpi-strip">
+          <div class="kpi-chip">
+            <span class="kpi-label">Intransitáveis</span>
+            <strong id="kpi-intrans" class="kpi-value">--</strong>
+          </div>
+          <div class="kpi-chip">
+            <span class="kpi-label">Transitáveis</span>
+            <strong id="kpi-trans" class="kpi-value">--</strong>
+          </div>
+          <div class="kpi-chip">
+            <span class="kpi-label">Pico de chuva (1h)</span>
+            <strong id="kpi-rain" class="kpi-value">--</strong>
+          </div>
+          <div class="kpi-chip">
+            <span class="kpi-label">Rios SAISP</span>
+            <strong id="kpi-saisp" class="kpi-value">--</strong>
+          </div>
+        </div>
+        <p id="last-updated" class="last-updated">Atualizado em --</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Aviso de falha parcial em alguma fonte -->
+    <div id="partial-warning" class="alert-notice hidden" role="status"></div>
+
+    <!-- Mapa Interativo -->
+    <section class="card map-section" aria-labelledby="map-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="map-heading">Mapa em Tempo Real</h2>
+          <p class="section-sub">Corredor Guarulhos ↔ Marginais Tietê/Pinheiros ↔ Zona Leste</p>
+        </div>
+        <div class="map-controls">
+          <button id="btn-toggle-radar" class="ctrl-btn active" type="button" aria-pressed="true">
+            Radar: Ligado
+          </button>
+          <button id="btn-toggle-inactive" class="ctrl-btn" type="button" aria-pressed="false">
+            Inativos hoje
+          </button>
+          <button id="btn-center-map" class="ctrl-btn" type="button" title="Centralizar na RMSP">
+            ⌖ RMSP
+          </button>
+        </div>
+      </div>
+
+      <div id="radar-bar" class="radar-bar hidden">
+        <span class="radar-label">Radar RainViewer:</span>
+        <input id="radar-slider" type="range" min="0" max="0" value="0" aria-label="Selecionar horário do radar" />
+        <span id="radar-time" class="radar-time">--:--</span>
+      </div>
+
+      <div id="map" class="map-canvas" role="region" aria-label="Mapa de alagamentos e radar de chuva em São Paulo"></div>
+
+      <div class="map-legend">
+        <span class="legend-item"><i class="dot dot-red"></i> Intransitável (ativo)</span>
+        <span class="legend-item"><i class="dot dot-amber"></i> Transitável (ativo)</span>
+        <span class="legend-item"><i class="dot dot-slate"></i> Inativo hoje</span>
+        <span class="legend-item"><i class="dot dot-blue"></i> Chuva 1h (Open-Meteo)</span>
+      </div>
+    </section>
+
+    <!-- Cards de Chuva por Região -->
+    <section class="section-block" aria-labelledby="rain-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="rain-heading">Chuva por Região</h2>
+          <p class="section-sub">Leitura atual, última 1h e acumulado 3h (Open-Meteo) — clique no card para focar no mapa</p>
+        </div>
+      </div>
+      <div id="rain-grid" class="rain-grid">
+        <div class="card skeleton-card">Carregando leituras de chuva...</div>
+      </div>
+    </section>
+
+    <!-- Alertas Hidrológicos SAISP -->
+    <section class="section-block" aria-labelledby="saisp-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="saisp-heading">Nível de Rios e Córregos (SAISP / FCTH)</h2>
+          <p id="saisp-sub" class="section-sub">Avisos hidrológicos públicos das últimas 18h na bacia do Alto Tietê</p>
+        </div>
+      </div>
+      <div id="saisp-container" class="saisp-grid">
+        <div class="card skeleton-card">Verificando avisos do SAISP...</div>
+      </div>
+    </section>
+
+    <!-- Lista de Pontos do CGE-SP -->
+    <section class="card list-section" aria-labelledby="cge-heading">
+      <div class="section-header">
+        <div>
+          <h2 id="cge-heading">Pontos de Alagamento (CGE-SP)</h2>
+          <p id="cge-sub" class="section-sub">Clique em um ponto para localizar no mapa</p>
+        </div>
+      </div>
+
+      <div class="filters-bar">
+        <div class="chip-group" role="group" aria-label="Filtrar por status">
+          <button class="filter-chip active" data-status="ativos" type="button">Ativos</button>
+          <button class="filter-chip" data-status="intransitavel" type="button">Intransitáveis</button>
+          <button class="filter-chip" data-status="transitavel" type="button">Transitáveis</button>
+          <button class="filter-chip" data-status="inativos" type="button">Inativos hoje</button>
+          <button class="filter-chip" data-status="todos" type="button">Todos</button>
+        </div>
+
+        <div class="filter-right">
+          <label class="toggle-inline">
+            <input id="chk-monitored-only" type="checkbox" />
+            <span>Apenas Marginais / ZL / Guarulhos</span>
+          </label>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="Buscar via, referência ou bairro..."
+            aria-label="Buscar via, referência ou bairro"
+          />
+        </div>
+      </div>
+
+      <div id="cge-list" class="cge-list">
+        <div class="empty-state">Carregando lista de alagamentos...</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé transparente -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-sources">
+        <strong>Status das fontes:</strong>
+        <div id="source-pills" class="source-pills"></div>
+      </div>
+
+      <p class="footer-note">
+        Atualização automática a cada <strong>~15 minutos</strong> via GitHub Actions (100% gratuito e sem rastreadores).
+        O índice de risco (Verde / Amarelo / Vermelho) é uma heurística informativa baseada nos pontos do CGE-SP, chuva na bacia (Open-Meteo) e avisos de rios (SAISP).
+        Em emergências, acione a <strong>Defesa Civil (199)</strong> ou a <strong>CET (156)</strong>.
+      </p>
+
+      <nav class="footer-links" aria-label="Portais oficiais">
+        <a href="https://www.cgesp.org/v3/alagamentos.jsp" target="_blank" rel="noopener noreferrer">CGE-SP (Alagamentos)</a>
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo API</a>
+        <a href="https://www.saisp.br/geral/avisos.jsp" target="_blank" rel="noopener noreferrer">SAISP / FCTH (Avisos)</a>
+        <a href="https://www.rainviewer.com/" target="_blank" rel="noopener noreferrer">RainViewer Radar</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="app.js"></script>
+</body>
+</html>
