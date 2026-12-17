@@ -2,7 +2,9 @@
 
 Painel público, gratuito e mobile-first para acompanhar alagamentos e chuvas em tempo real na Região Metropolitana de São Paulo, com foco nas **Marginais Tietê e Pinheiros**, **Zona Leste** e **eixo Guarulhos–SP**.
 
-Funciona 100% de graça com **GitHub Pages** (`/docs`) + **GitHub Actions** (atualização automática a cada ~15 minutos).
+🔗 **Acesse o painel ao vivo:** [https://ruizjgg.github.io/Radar-Alagamento-SP/](https://ruizjgg.github.io/Radar-Alagamento-SP/)
+
+Funciona de graça com **GitHub Pages** (`/docs`) + **GitHub Actions** (atualização automática a cada ~15 minutos).
 
 ## Fontes de dados (sem chave de API)
 
@@ -43,4 +45,8 @@ Acesse `http://localhost:8000` no navegador.
    - Marque **Read and write permissions** → clique em **Save**.
 4. Em **Actions → Atualizar Monitor de Alagamentos SP**, clique em **Run workflow** para executar a primeira coleta imediatamente (depois ela roda automaticamente a cada ~15 minutos).
 
-> **Aviso:** Este painel consolida dados públicos em caráter informativo e heurístico. Em emergências, consulte os canais oficiais (Defesa Civil `199`, CET `156`, CGE-SP e SAISP).
+## Desenvolvimento com IA
+
+Este projeto foi desenvolvido com auxílio de inteligência artificial usando **Google Antigravity** (planejamento, inspeção das respostas HTTP das fontes, geração e teste local do código) e **Gemini** (definição da arquitetura, regras de negócio, publicação no GitHub Pages e ajuste do workflow do GitHub Actions com `git clone` direto para compatibilidade com repositórios `sha256`).
+
+> **Aviso:** Este painel consolida dados públicos em caráter informativo e heurístico, e o agendamento gratuito do GitHub Actions geralmente sofre atrasos de alguns minutos em horários de pico. Em emergências, consulte os canais oficiais (Defesa Civil `199`, CET `156`, CGE-SP e SAISP).
