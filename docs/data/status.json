@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T02:32:37.937179+00:00",
-  "generated_at_brt": "17/12/2026 23:32",
-  "generated_at_brt_iso": "2026-12-17T23:32:37.937179-03:00",
+  "generated_at_utc": "2026-12-18T08:45:21.101945+00:00",
+  "generated_at_brt": "18/12/2026 05:45",
+  "generated_at_brt_iso": "2026-12-18T05:45:21.101945-03:00",
   "risk": {
     "level": "verde",
     "label": "Normal",
@@ -21,14 +21,14 @@
     }
   },
   "cge": {
-    "reference_date": "17/12/2026",
-    "empty_day": false,
+    "reference_date": "18/12/2026",
+    "empty_day": true,
     "counts": {
-      "total_today": 5,
+      "total_today": 0,
       "active_total": 0,
       "active_intransitavel": 0,
       "active_transitavel": 0,
-      "inactive_total": 5,
+      "inactive_total": 0,
       "monitored_active_total": 0,
       "monitored_active_intransitavel": 0,
       "monitored_active_transitavel": 0
@@ -36,106 +36,10 @@
     "official_summary": {
       "ativos_transitaveis": 0,
       "ativos_intransitaveis": 0,
-      "inativos_transitaveis": 3,
-      "inativos_intransitaveis": 2
+      "inativos_transitaveis": 0,
+      "inativos_intransitaveis": 0
     },
-    "points": [
-      {
-        "id": "3719679251",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "AV COMEN MARTINELLI",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "R VISC DE NANIQUE",
-        "inicio": "00:36",
-        "fim": "02:57",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.5092,
-        "lon": -46.6762,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "275029da81",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Norte",
-        "bairro": "Pirituba/Jaraguá",
-        "via": "AV RAIMUNDO PEREIRA DE MAGALHAES",
-        "sentido": "AMBOS",
-        "referencia": "1519",
-        "inicio": "01:29",
-        "fim": "02:32",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Norte",
-        "lat": -23.488,
-        "lon": -46.728,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "936571646a",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Zona Norte",
-        "bairro": "Pirituba/Jaraguá",
-        "via": "AV RAIMUNDO PEREIRA DE MAGALHAES",
-        "sentido": "AMBOS",
-        "referencia": "PTE COMUNIDADE HUNGARA",
-        "inicio": "01:29",
-        "fim": "08:25",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Norte",
-        "lat": -23.488923,
-        "lon": -46.727401,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "f343caf28a",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "AV COMEN MARTINELLI",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "342",
-        "inicio": "05:50",
-        "fim": "06:08",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.50812,
-        "lon": -46.67641,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "f0cc7a5d0a",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "R SEN JOAQUIM RIBEIRO DO VALLE",
-        "sentido": "NAO INFORMADO",
-        "referencia": "AV DR GASTAO VIDIGAL",
-        "inicio": "08:29",
-        "fim": "08:36",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.522,
-        "lon": -46.703,
-        "coord_precision": "subprefeitura"
-      }
-    ]
+    "points": []
   },
   "rain": [
     {
@@ -144,8 +48,8 @@
       "short_name": "Guarulhos",
       "lat": -23.4543,
       "lon": -46.5337,
-      "observed_at": "2026-12-17T23:30",
-      "temperature_c": 18.6,
+      "observed_at": "2026-12-18T05:45",
+      "temperature_c": 18.2,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
@@ -155,19 +59,19 @@
       "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "20:00",
+          "time": "02:00",
           "mm": 0.0
         },
         {
-          "time": "21:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "05:00",
           "mm": 0.0
         }
       ]
@@ -178,8 +82,8 @@
       "short_name": "Marginal Tietê",
       "lat": -23.5162,
       "lon": -46.629,
-      "observed_at": "2026-12-17T23:30",
-      "temperature_c": 19.1,
+      "observed_at": "2026-12-18T05:45",
+      "temperature_c": 18.2,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
@@ -189,19 +93,19 @@
       "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "20:00",
+          "time": "02:00",
           "mm": 0.0
         },
         {
-          "time": "21:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "05:00",
           "mm": 0.0
         }
       ]
@@ -212,8 +116,8 @@
       "short_name": "Marginal Pinheiros",
       "lat": -23.575,
       "lon": -46.693,
-      "observed_at": "2026-12-17T23:30",
-      "temperature_c": 19.3,
+      "observed_at": "2026-12-18T05:45",
+      "temperature_c": 18.4,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
@@ -223,19 +127,19 @@
       "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "20:00",
+          "time": "02:00",
           "mm": 0.0
         },
         {
-          "time": "21:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "05:00",
           "mm": 0.0
         }
       ]
@@ -246,8 +150,8 @@
       "short_name": "Zona Leste",
       "lat": -23.5405,
       "lon": -46.512,
-      "observed_at": "2026-12-17T23:30",
-      "temperature_c": 18.7,
+      "observed_at": "2026-12-18T05:45",
+      "temperature_c": 17.6,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
@@ -257,19 +161,19 @@
       "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "20:00",
+          "time": "02:00",
           "mm": 0.0
         },
         {
-          "time": "21:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "05:00",
           "mm": 0.0
         }
       ]
@@ -278,6 +182,16 @@
   "saisp": {
     "window_hours": 18,
     "active_alerts": [
+      {
+        "station_code": "BPIRABJJUS",
+        "station_name": "Posto Rio Tietê - Barragem Pirapora Jusante - Pirapora do Bom Jesus em estado de ATENÇÃO desde as 04:50.",
+        "level": "ATENCAO",
+        "severity": 1,
+        "main_basin_river": true,
+        "time_brt": "18/12 05:09",
+        "timestamp_iso": "2026-12-18T05:09:41-03:00",
+        "message": "Posto Rio Tietê - Barragem Pirapora Jusante - Pirapora do Bom Jesus em estado de ATENÇÃO desde as 04:50."
+      },
       {
         "station_code": "BPIRABJJ",
         "station_name": "Posto Rio Tietê - Barragem Pirapora Jusante / Pirapora do Bom Jesus",
@@ -297,16 +211,6 @@
         "time_brt": "17/12 20:20",
         "timestamp_iso": "2026-12-17T20:20:16-03:00",
         "message": "Posto Rio Tietê - Barragem Pirapora Montante - Pirapora do Bom Jesus retornou ao estado de Atenção."
-      },
-      {
-        "station_code": "SANTPARNAIBA",
-        "station_name": "Posto Rio Tietê - Santana do Parnaíba - Santana de Parnaíba",
-        "level": "ATENCAO",
-        "severity": 1,
-        "main_basin_river": true,
-        "time_brt": "17/12 10:28",
-        "timestamp_iso": "2026-12-17T10:28:47-03:00",
-        "message": "Posto Rio Tietê - Santana do Parnaíba - Santana de Parnaíba recuou de ALERTA para ATENCAO."
       }
     ],
     "main_river_critical_count": 0,
@@ -314,51 +218,51 @@
   },
   "radar": {
     "host": "https://tilecache.rainviewer.com",
-    "generated": 1797561022,
+    "generated": 1797583223,
     "max_native_zoom": 7,
     "color_scheme": 2,
     "latest_frame": {
-      "time": 1797561000,
-      "time_brt": "23:30",
-      "path": "/v2/radar/c73343a28461",
-      "tile_url": "https://tilecache.rainviewer.com/v2/radar/c73343a28461/256/{z}/{x}/{y}/2/1_1.png"
+      "time": 1797583200,
+      "time_brt": "05:40",
+      "path": "/v2/radar/95a51143bf40",
+      "tile_url": "https://tilecache.rainviewer.com/v2/radar/95a51143bf40/256/{z}/{x}/{y}/2/1_1.png"
     },
     "frames": [
       {
-        "time": 1797558000,
-        "time_brt": "22:40",
-        "path": "/v2/radar/898014465a98",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/898014465a98/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797580200,
+        "time_brt": "04:50",
+        "path": "/v2/radar/53c2abf11412",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/53c2abf11412/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797558600,
-        "time_brt": "22:50",
-        "path": "/v2/radar/9e96a27bc633",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/9e96a27bc633/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797580800,
+        "time_brt": "05:00",
+        "path": "/v2/radar/2649fdd9b204",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/2649fdd9b204/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797559200,
-        "time_brt": "23:00",
-        "path": "/v2/radar/02de8fe5ccb8",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/02de8fe5ccb8/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797581400,
+        "time_brt": "05:10",
+        "path": "/v2/radar/5b248963fa6a",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/5b248963fa6a/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797559800,
-        "time_brt": "23:10",
-        "path": "/v2/radar/ea7928a6de55",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/ea7928a6de55/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797582000,
+        "time_brt": "05:20",
+        "path": "/v2/radar/31e93fb39ecf",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/31e93fb39ecf/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797560400,
-        "time_brt": "23:20",
-        "path": "/v2/radar/701ee86364ea",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/701ee86364ea/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797582600,
+        "time_brt": "05:30",
+        "path": "/v2/radar/eb7e28650045",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/eb7e28650045/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797561000,
-        "time_brt": "23:30",
-        "path": "/v2/radar/c73343a28461",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/c73343a28461/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797583200,
+        "time_brt": "05:40",
+        "path": "/v2/radar/95a51143bf40",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/95a51143bf40/256/{z}/{x}/{y}/2/1_1.png"
       }
     ]
   },
@@ -366,25 +270,25 @@
     "cge_sp": {
       "ok": true,
       "url": "https://www.cgesp.org/v3/alagamentos.jsp",
-      "checked_at_utc": "2026-12-18T02:32:37.937179+00:00",
-      "note": "0 ativo(s), 5 registro(s) hoje"
+      "checked_at_utc": "2026-12-18T08:45:21.101945+00:00",
+      "note": "0 ativo(s), 0 registro(s) hoje"
     },
     "open_meteo": {
       "ok": true,
       "url": "https://api.open-meteo.com/v1/forecast",
-      "checked_at_utc": "2026-12-18T02:32:37.937179+00:00",
+      "checked_at_utc": "2026-12-18T08:45:21.101945+00:00",
       "note": "4 regiões coletadas (fonte primária de chuva)"
     },
     "saisp": {
       "ok": true,
       "url": "https://www.saisp.br/geral/avisos.jsp",
-      "checked_at_utc": "2026-12-18T02:32:37.937179+00:00",
+      "checked_at_utc": "2026-12-18T08:45:21.101945+00:00",
       "note": "3 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
     },
     "rainviewer": {
       "ok": true,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
-      "checked_at_utc": "2026-12-18T02:32:37.937179+00:00",
+      "checked_at_utc": "2026-12-18T08:45:21.101945+00:00",
       "note": "6 frame(s) de radar disponíveis (maxNativeZoom=7)"
     }
   }
