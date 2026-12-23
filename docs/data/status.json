@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T23:32:41.387288+00:00",
-  "generated_at_brt": "22/12/2026 20:32",
-  "generated_at_brt_iso": "2026-12-22T20:32:41.387288-03:00",
+  "generated_at_utc": "2026-12-23T03:38:39.644225+00:00",
+  "generated_at_brt": "23/12/2026 00:38",
+  "generated_at_brt_iso": "2026-12-23T00:38:39.644225-03:00",
   "risk": {
     "level": "amarelo",
     "label": "Atenção",
-    "summary": "SAISP em ALERTA/EMERGÊNCIA: Posto Rio Aricanduva - Shopping / São Paulo em estado de EMERGÊNCIA desde as 16:50., Posto Rio Aricanduva - Shopping (+2).",
+    "summary": "SAISP em ALERTA/EMERGÊNCIA: Posto Rio Aricanduva - Shopping / São Paulo em estado de EMERGÊNCIA desde as 16:50., Posto Rio Aricanduva - Shopping (+1).",
     "reasons": [
-      "SAISP em ALERTA/EMERGÊNCIA: Posto Rio Aricanduva - Shopping / São Paulo em estado de EMERGÊNCIA desde as 16:50., Posto Rio Aricanduva - Shopping (+2)"
+      "SAISP em ALERTA/EMERGÊNCIA: Posto Rio Aricanduva - Shopping / São Paulo em estado de EMERGÊNCIA desde as 16:50., Posto Rio Aricanduva - Shopping (+1)"
     ],
     "metrics": {
-      "max_rain_1h_mm": 4.8,
-      "max_rain_1h_region": "Marginal Pinheiros",
-      "max_rain_3h_mm": 5.1,
-      "max_rain_3h_region": "Marginal Pinheiros",
-      "saisp_main_river_alerts": 4
+      "max_rain_1h_mm": 0.0,
+      "max_rain_1h_region": "Zona Leste",
+      "max_rain_3h_mm": 0.0,
+      "max_rain_3h_region": "Zona Leste",
+      "saisp_main_river_alerts": 3
     }
   },
   "cge": {
-    "reference_date": "22/12/2026",
-    "empty_day": false,
+    "reference_date": "23/12/2026",
+    "empty_day": true,
     "counts": {
-      "total_today": 19,
+      "total_today": 0,
       "active_total": 0,
       "active_intransitavel": 0,
       "active_transitavel": 0,
-      "inactive_total": 19,
+      "inactive_total": 0,
       "monitored_active_total": 0,
       "monitored_active_intransitavel": 0,
       "monitored_active_transitavel": 0
@@ -34,372 +34,10 @@
     "official_summary": {
       "ativos_transitaveis": 0,
       "ativos_intransitaveis": 0,
-      "inativos_transitaveis": 5,
-      "inativos_intransitaveis": 14
+      "inativos_transitaveis": 0,
+      "inativos_intransitaveis": 0
     },
-    "points": [
-      {
-        "id": "8e6c31cc14",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Leste",
-        "bairro": "Itaquera",
-        "via": "AV ITAQUERA",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "R CAMPINAS DO PIAUI",
-        "inicio": "15:24",
-        "fim": "16:22",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.541,
-        "lon": -46.456,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "ef66f0d0c0",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Leste",
-        "bairro": "Aricanduva/ Vila Formosa",
-        "via": "AV REG FEIJO",
-        "sentido": "AMBOS",
-        "referencia": "AV DR EDUARDO COTCHING",
-        "inicio": "15:39",
-        "fim": "18:46",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.5685,
-        "lon": -46.519,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "196fdf4080",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Leste",
-        "bairro": "Aricanduva/ Vila Formosa",
-        "via": "AV ARICANDUVA",
-        "sentido": "MARGINAL/ITAQUERA",
-        "referencia": "ALTURA DO N. 5200",
-        "inicio": "16:38",
-        "fim": "18:47",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.562,
-        "lon": -46.5125,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "1ae908cbac",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Leste",
-        "bairro": "Aricanduva/ Vila Formosa",
-        "via": "AV ARICANDUVA",
-        "sentido": "ITAQUERA/MARGINAL",
-        "referencia": "AV ITAQUERA",
-        "inicio": "17:20",
-        "fim": "17:52",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.56304,
-        "lon": -46.512142,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "bc0320b8d3",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Leste",
-        "bairro": "Mooca",
-        "via": "PC CIRO PONTES",
-        "sentido": "UNICO",
-        "referencia": "R BRESSER",
-        "inicio": "17:26",
-        "fim": "18:43",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.553,
-        "lon": -46.597,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "fd2a61c39d",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Leste",
-        "bairro": "Aricanduva/ Vila Formosa",
-        "via": "AV ARICANDUVA",
-        "sentido": "MARGINAL/ITAQUERA",
-        "referencia": "AV DALILA",
-        "inicio": "17:32",
-        "fim": "18:46",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.562153,
-        "lon": -46.513589,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "68e88ebed4",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Leste",
-        "bairro": "Aricanduva/ Vila Formosa",
-        "via": "AV ARICANDUVA",
-        "sentido": "MARGINAL/ITAQUERA",
-        "referencia": "R MANILHA",
-        "inicio": "17:34",
-        "fim": "18:45",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.56289,
-        "lon": -46.511853,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "57618fa328",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Sudeste",
-        "bairro": "Ipiranga",
-        "via": "R PRES BATISTA PEREIRA",
-        "sentido": "UNICO",
-        "referencia": "AV DO ESTADO",
-        "inicio": "16:45",
-        "fim": "17:32",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Sudeste",
-        "lat": -23.5465,
-        "lon": -46.6255,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "0c39750f14",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Centro",
-        "bairro": "Sé",
-        "via": "R TEIXEIRA LEITE",
-        "sentido": "AMBOS",
-        "referencia": "R S PAULO (LIBERDADE)",
-        "inicio": "16:54",
-        "fim": "17:54",
-        "corredor_monitorado": false,
-        "corredor_tag": "Centro",
-        "lat": -23.5505,
-        "lon": -46.6333,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "07f32af2db",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Sudeste",
-        "bairro": "Vila Mariana",
-        "via": "AV VINTE E TRES DE MAIO",
-        "sentido": "SANTANA/AEROPORTO",
-        "referencia": "VD GAL EUCLIDES DE FIGUEIREDO",
-        "inicio": "17:14",
-        "fim": "17:51",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Sudeste",
-        "lat": -23.568,
-        "lon": -46.6415,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "f8b968aaa9",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Lapa",
-        "via": "AV POMPEIA",
-        "sentido": "POMPEIA/MARGINAL",
-        "referencia": "R PALESTRA ITALIA",
-        "inicio": "17:16",
-        "fim": "18:51",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.522,
-        "lon": -46.703,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "062982a0c4",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Pinheiros",
-        "via": "TN DIRCE CAMARGO",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "MEIO DO MESMO",
-        "inicio": "17:31",
-        "fim": "17:44",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.566057,
-        "lon": -46.692433,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "3a3ea357a9",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Zona Sudeste",
-        "bairro": "Vila Mariana",
-        "via": "AV ANTONIO J. DE MOURA ANDRADE",
-        "sentido": "IBIRAPUERA/MARGINAL",
-        "referencia": "R CANDIDO DO NASCIMENTO",
-        "inicio": "17:36",
-        "fim": "18:43",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Sudeste",
-        "lat": -23.588962,
-        "lon": -46.633901,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "246f4af2f4",
-        "ativo": false,
-        "transitavel": false,
-        "status": "inativo_intransitavel",
-        "status_label": "Inativo Intransitável",
-        "regiao": "Centro",
-        "bairro": "Sé",
-        "via": "PC NINA RODRIGUES",
-        "sentido": "AMBOS",
-        "referencia": "R S PAULO (LIBERDADE)",
-        "inicio": "17:51",
-        "fim": "18:50",
-        "corredor_monitorado": false,
-        "corredor_tag": "Centro",
-        "lat": -23.549454,
-        "lon": -46.63296,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "98bd3d339e",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Zona Leste",
-        "bairro": "Aricanduva/ Vila Formosa",
-        "via": "AV ARICANDUVA",
-        "sentido": "CENTRO/BAIRRO",
-        "referencia": "AV GOV ADHEMAR PEREIRA DE BARROS",
-        "inicio": "17:06",
-        "fim": "18:51",
-        "corredor_monitorado": true,
-        "corredor_tag": "Zona Leste",
-        "lat": -23.562191,
-        "lon": -46.513583,
-        "coord_precision": "landmark"
-      },
-      {
-        "id": "dcd0b8536d",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Pinheiros",
-        "via": "AV DRA RUTH CARDOSO",
-        "sentido": "INTERLAGOS/CASTELO",
-        "referencia": "R SUMIDOURO",
-        "inicio": "16:48",
-        "fim": "18:44",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.567,
-        "lon": -46.693,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "1f8e4ff2b2",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Centro",
-        "bairro": "Sé",
-        "via": "R DA CONSOLACAO",
-        "sentido": "BAIRRO/CENTRO",
-        "referencia": "PC FRANKLIN ROOSEVELT",
-        "inicio": "16:54",
-        "fim": "17:31",
-        "corredor_monitorado": false,
-        "corredor_tag": "Centro",
-        "lat": -23.550106,
-        "lon": -46.632273,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "cd89afa752",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Zona Sudeste",
-        "bairro": "Vila Mariana",
-        "via": "AV PROF ASCENDINO REIS",
-        "sentido": "CENTRO/BAIRRO",
-        "referencia": "PC JUCA MULATO",
-        "inicio": "17:00",
-        "fim": "17:23",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Sudeste",
-        "lat": -23.589,
-        "lon": -46.635,
-        "coord_precision": "subprefeitura"
-      },
-      {
-        "id": "0a6505308d",
-        "ativo": false,
-        "transitavel": true,
-        "status": "inativo_transitavel",
-        "status_label": "Inativo Transitável",
-        "regiao": "Zona Oeste",
-        "bairro": "Butantã",
-        "via": "AV JULES RIMET",
-        "sentido": "UNICO",
-        "referencia": "455",
-        "inicio": "18:11",
-        "fim": "19:25",
-        "corredor_monitorado": false,
-        "corredor_tag": "Zona Oeste",
-        "lat": -23.571,
-        "lon": -46.727,
-        "coord_precision": "subprefeitura"
-      }
-    ]
+    "points": []
   },
   "rain": [
     {
@@ -408,31 +46,31 @@
       "short_name": "Guarulhos",
       "lat": -23.4543,
       "lon": -46.5337,
-      "observed_at": "2026-12-22T20:30",
-      "temperature_c": 22.3,
-      "precip_current_15m_mm": 0.85,
-      "rain_1h_mm": 1.9,
-      "rain_3h_mm": 2.0,
-      "intensity": "fraca",
-      "weather_code": 95,
-      "weather_label": "Tempestade",
-      "weather_icon": "storm",
+      "observed_at": "2026-12-23T00:30",
+      "temperature_c": 21.9,
+      "precip_current_15m_mm": 0.0,
+      "rain_1h_mm": 0.0,
+      "rain_3h_mm": 0.0,
+      "intensity": "sem_chuva",
+      "weather_code": 3,
+      "weather_label": "Nublado",
+      "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "17:00",
-          "mm": 0.5
-        },
-        {
-          "time": "18:00",
-          "mm": 0.1
-        },
-        {
-          "time": "19:00",
+          "time": "21:00",
           "mm": 0.0
         },
         {
-          "time": "20:00",
-          "mm": 1.9
+          "time": "22:00",
+          "mm": 0.0
+        },
+        {
+          "time": "23:00",
+          "mm": 0.0
+        },
+        {
+          "time": "00:00",
+          "mm": 0.0
         }
       ]
     },
@@ -442,31 +80,31 @@
       "short_name": "Marginal Tietê",
       "lat": -23.5162,
       "lon": -46.629,
-      "observed_at": "2026-12-22T20:30",
-      "temperature_c": 23.0,
-      "precip_current_15m_mm": 0.55,
-      "rain_1h_mm": 2.7,
-      "rain_3h_mm": 3.2,
-      "intensity": "fraca",
-      "weather_code": 80,
-      "weather_label": "Pancadas fracas",
-      "weather_icon": "rain",
+      "observed_at": "2026-12-23T00:30",
+      "temperature_c": 23.7,
+      "precip_current_15m_mm": 0.0,
+      "rain_1h_mm": 0.0,
+      "rain_3h_mm": 0.0,
+      "intensity": "sem_chuva",
+      "weather_code": 3,
+      "weather_label": "Nublado",
+      "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "17:00",
-          "mm": 0.1
-        },
-        {
-          "time": "18:00",
+          "time": "21:00",
           "mm": 0.0
         },
         {
-          "time": "19:00",
-          "mm": 0.5
+          "time": "22:00",
+          "mm": 0.0
         },
         {
-          "time": "20:00",
-          "mm": 2.7
+          "time": "23:00",
+          "mm": 0.0
+        },
+        {
+          "time": "00:00",
+          "mm": 0.0
         }
       ]
     },
@@ -476,31 +114,31 @@
       "short_name": "Marginal Pinheiros",
       "lat": -23.575,
       "lon": -46.693,
-      "observed_at": "2026-12-22T20:30",
-      "temperature_c": 23.2,
-      "precip_current_15m_mm": 0.3,
-      "rain_1h_mm": 4.8,
-      "rain_3h_mm": 5.1,
-      "intensity": "fraca",
-      "weather_code": 55,
-      "weather_label": "Garoa forte",
-      "weather_icon": "drizzle",
+      "observed_at": "2026-12-23T00:30",
+      "temperature_c": 24.7,
+      "precip_current_15m_mm": 0.0,
+      "rain_1h_mm": 0.0,
+      "rain_3h_mm": 0.0,
+      "intensity": "sem_chuva",
+      "weather_code": 3,
+      "weather_label": "Nublado",
+      "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "17:00",
-          "mm": 0.3
+          "time": "21:00",
+          "mm": 0.0
         },
         {
-          "time": "18:00",
-          "mm": 0.1
+          "time": "22:00",
+          "mm": 0.0
         },
         {
-          "time": "19:00",
-          "mm": 0.2
+          "time": "23:00",
+          "mm": 0.0
         },
         {
-          "time": "20:00",
-          "mm": 4.8
+          "time": "00:00",
+          "mm": 0.0
         }
       ]
     },
@@ -510,31 +148,31 @@
       "short_name": "Zona Leste",
       "lat": -23.5405,
       "lon": -46.512,
-      "observed_at": "2026-12-22T20:30",
-      "temperature_c": 23.2,
-      "precip_current_15m_mm": 0.83,
-      "rain_1h_mm": 2.7,
-      "rain_3h_mm": 3.1,
-      "intensity": "fraca",
-      "weather_code": 95,
-      "weather_label": "Tempestade",
-      "weather_icon": "storm",
+      "observed_at": "2026-12-23T00:30",
+      "temperature_c": 23.5,
+      "precip_current_15m_mm": 0.0,
+      "rain_1h_mm": 0.0,
+      "rain_3h_mm": 0.0,
+      "intensity": "sem_chuva",
+      "weather_code": 3,
+      "weather_label": "Nublado",
+      "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "17:00",
-          "mm": 0.2
+          "time": "21:00",
+          "mm": 0.0
         },
         {
-          "time": "18:00",
-          "mm": 0.2
+          "time": "22:00",
+          "mm": 0.0
         },
         {
-          "time": "19:00",
-          "mm": 0.2
+          "time": "23:00",
+          "mm": 0.0
         },
         {
-          "time": "20:00",
-          "mm": 2.7
+          "time": "00:00",
+          "mm": 0.0
         }
       ]
     }
@@ -574,13 +212,13 @@
       },
       {
         "station_code": "ARICARC",
-        "station_name": "Posto Rio Aricanduva - Av. Ragueb Chohfi em estado de ALERTA desde as 15:50.",
-        "level": "ALERTA",
-        "severity": 2,
+        "station_name": "Posto Rio Aricanduva - Av. Ragueb Chohfi",
+        "level": "ATENCAO",
+        "severity": 1,
         "main_basin_river": true,
-        "time_brt": "22/12 16:59",
-        "timestamp_iso": "2026-12-22T16:59:47-03:00",
-        "message": "Posto Rio Aricanduva - Av. Ragueb Chohfi em estado de ALERTA desde as 15:50."
+        "time_brt": "22/12 22:13",
+        "timestamp_iso": "2026-12-22T22:13:46-03:00",
+        "message": "Posto Rio Aricanduva - Av. Ragueb Chohfi recuou para o estado de ATENÇÃO as 21:20."
       },
       {
         "station_code": "ARICASHOPP",
@@ -633,56 +271,56 @@
         "message": "Posto Córrego Jacú - Jd. Pantanal / São Paulo em estado de ATENÇÃO desde as 16:00."
       }
     ],
-    "main_river_critical_count": 4,
+    "main_river_critical_count": 3,
     "returned_to_normal_count": 7
   },
   "radar": {
     "host": "https://tilecache.rainviewer.com",
-    "generated": 1797982226,
+    "generated": 1797996929,
     "max_native_zoom": 7,
     "color_scheme": 2,
     "latest_frame": {
-      "time": 1797982200,
-      "time_brt": "20:30",
-      "path": "/v2/radar/fe3ef04002c6",
-      "tile_url": "https://tilecache.rainviewer.com/v2/radar/fe3ef04002c6/256/{z}/{x}/{y}/2/1_1.png"
+      "time": 1797996600,
+      "time_brt": "00:30",
+      "path": "/v2/radar/1251114cdb45",
+      "tile_url": "https://tilecache.rainviewer.com/v2/radar/1251114cdb45/256/{z}/{x}/{y}/2/1_1.png"
     },
     "frames": [
       {
-        "time": 1797979200,
-        "time_brt": "19:40",
-        "path": "/v2/radar/4da750f48d96",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/4da750f48d96/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797993600,
+        "time_brt": "23:40",
+        "path": "/v2/radar/77da2b2d5731",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/77da2b2d5731/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797979800,
-        "time_brt": "19:50",
-        "path": "/v2/radar/8ee761925a8e",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/8ee761925a8e/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797994200,
+        "time_brt": "23:50",
+        "path": "/v2/radar/cc65357cd8a4",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/cc65357cd8a4/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797980400,
-        "time_brt": "20:00",
-        "path": "/v2/radar/9a5513d2d68d",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/9a5513d2d68d/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797994800,
+        "time_brt": "00:00",
+        "path": "/v2/radar/ad11cc529e1f",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/ad11cc529e1f/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797981000,
-        "time_brt": "20:10",
-        "path": "/v2/radar/ccdc1c8eabef",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/ccdc1c8eabef/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797995400,
+        "time_brt": "00:10",
+        "path": "/v2/radar/9e2617adebf0",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/9e2617adebf0/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797981600,
-        "time_brt": "20:20",
-        "path": "/v2/radar/86ca30b49a5f",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/86ca30b49a5f/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797996000,
+        "time_brt": "00:20",
+        "path": "/v2/radar/34e3a4d8ca3b",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/34e3a4d8ca3b/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1797982200,
-        "time_brt": "20:30",
-        "path": "/v2/radar/fe3ef04002c6",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/fe3ef04002c6/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1797996600,
+        "time_brt": "00:30",
+        "path": "/v2/radar/1251114cdb45",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/1251114cdb45/256/{z}/{x}/{y}/2/1_1.png"
       }
     ]
   },
@@ -690,25 +328,25 @@
     "cge_sp": {
       "ok": true,
       "url": "https://www.cgesp.org/v3/alagamentos.jsp",
-      "checked_at_utc": "2026-12-22T23:32:41.387288+00:00",
-      "note": "0 ativo(s), 19 registro(s) hoje"
+      "checked_at_utc": "2026-12-23T03:38:39.644225+00:00",
+      "note": "0 ativo(s), 0 registro(s) hoje"
     },
     "open_meteo": {
       "ok": true,
       "url": "https://api.open-meteo.com/v1/forecast",
-      "checked_at_utc": "2026-12-22T23:32:41.387288+00:00",
+      "checked_at_utc": "2026-12-23T03:38:39.644225+00:00",
       "note": "4 regiões coletadas (fonte primária de chuva)"
     },
     "saisp": {
       "ok": true,
       "url": "https://www.saisp.br/geral/avisos.jsp",
-      "checked_at_utc": "2026-12-22T23:32:41.387288+00:00",
+      "checked_at_utc": "2026-12-23T03:38:39.644225+00:00",
       "note": "9 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
     },
     "rainviewer": {
       "ok": true,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
-      "checked_at_utc": "2026-12-22T23:32:41.387288+00:00",
+      "checked_at_utc": "2026-12-23T03:38:39.644225+00:00",
       "note": "6 frame(s) de radar disponíveis (maxNativeZoom=7)"
     }
   }
