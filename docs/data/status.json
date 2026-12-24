@@ -1,25 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T02:35:45.966514+00:00",
-  "generated_at_brt": "23/12/2026 23:35",
-  "generated_at_brt_iso": "2026-12-23T23:35:45.966514-03:00",
+  "generated_at_utc": "2026-12-24T09:21:18.063148+00:00",
+  "generated_at_brt": "24/12/2026 06:21",
+  "generated_at_brt_iso": "2026-12-24T06:21:18.063148-03:00",
   "risk": {
-    "level": "amarelo",
-    "label": "Atenção",
-    "summary": "SAISP em ALERTA/EMERGÊNCIA: Posto Rio Tietê - Jd. Guaracy / Guarulhos.",
+    "level": "verde",
+    "label": "Normal",
+    "summary": "Sem pontos ativos no CGE nas áreas monitoradas, rios principais normais e sem chuva significativa na bacia.",
     "reasons": [
-      "SAISP em ALERTA/EMERGÊNCIA: Posto Rio Tietê - Jd. Guaracy / Guarulhos"
+      "0 pontos ativos no CGE nas áreas monitoradas",
+      "sem chuva significativa na bacia",
+      "Rios principais da bacia sem alerta no SAISP"
     ],
     "metrics": {
       "max_rain_1h_mm": 0.0,
       "max_rain_1h_region": "Zona Leste",
       "max_rain_3h_mm": 0.0,
       "max_rain_3h_region": "Zona Leste",
-      "saisp_main_river_alerts": 1
+      "saisp_main_river_alerts": 0
     }
   },
   "cge": {
-    "reference_date": "23/12/2026",
+    "reference_date": "24/12/2026",
     "empty_day": true,
     "counts": {
       "total_today": 0,
@@ -46,30 +48,30 @@
       "short_name": "Guarulhos",
       "lat": -23.4543,
       "lon": -46.5337,
-      "observed_at": "2026-12-23T23:30",
-      "temperature_c": 23.4,
+      "observed_at": "2026-12-24T06:15",
+      "temperature_c": 22.5,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
       "intensity": "sem_chuva",
-      "weather_code": 3,
-      "weather_label": "Nublado",
-      "weather_icon": "cloudy",
+      "weather_code": 0,
+      "weather_label": "Céu limpo",
+      "weather_icon": "clear",
       "hourly_series": [
         {
-          "time": "20:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "21:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "05:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "06:00",
           "mm": 0.0
         }
       ]
@@ -80,30 +82,30 @@
       "short_name": "Marginal Tietê",
       "lat": -23.5162,
       "lon": -46.629,
-      "observed_at": "2026-12-23T23:30",
-      "temperature_c": 26.8,
+      "observed_at": "2026-12-24T06:15",
+      "temperature_c": 23.8,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
       "intensity": "sem_chuva",
-      "weather_code": 3,
-      "weather_label": "Nublado",
-      "weather_icon": "cloudy",
+      "weather_code": 0,
+      "weather_label": "Céu limpo",
+      "weather_icon": "clear",
       "hourly_series": [
         {
-          "time": "20:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "21:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "05:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "06:00",
           "mm": 0.0
         }
       ]
@@ -114,30 +116,30 @@
       "short_name": "Marginal Pinheiros",
       "lat": -23.575,
       "lon": -46.693,
-      "observed_at": "2026-12-23T23:30",
-      "temperature_c": 29.0,
+      "observed_at": "2026-12-24T06:15",
+      "temperature_c": 24.9,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
       "intensity": "sem_chuva",
-      "weather_code": 3,
-      "weather_label": "Nublado",
-      "weather_icon": "cloudy",
+      "weather_code": 0,
+      "weather_label": "Céu limpo",
+      "weather_icon": "clear",
       "hourly_series": [
         {
-          "time": "20:00",
-          "mm": 0.1
-        },
-        {
-          "time": "21:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "05:00",
+          "mm": 0.0
+        },
+        {
+          "time": "06:00",
           "mm": 0.0
         }
       ]
@@ -148,30 +150,30 @@
       "short_name": "Zona Leste",
       "lat": -23.5405,
       "lon": -46.512,
-      "observed_at": "2026-12-23T23:30",
-      "temperature_c": 26.2,
+      "observed_at": "2026-12-24T06:15",
+      "temperature_c": 23.1,
       "precip_current_15m_mm": 0.0,
       "rain_1h_mm": 0.0,
       "rain_3h_mm": 0.0,
       "intensity": "sem_chuva",
-      "weather_code": 3,
-      "weather_label": "Nublado",
-      "weather_icon": "cloudy",
+      "weather_code": 0,
+      "weather_label": "Céu limpo",
+      "weather_icon": "clear",
       "hourly_series": [
         {
-          "time": "20:00",
+          "time": "03:00",
           "mm": 0.0
         },
         {
-          "time": "21:00",
+          "time": "04:00",
           "mm": 0.0
         },
         {
-          "time": "22:00",
+          "time": "05:00",
           "mm": 0.0
         },
         {
-          "time": "23:00",
+          "time": "06:00",
           "mm": 0.0
         }
       ]
@@ -179,88 +181,57 @@
   ],
   "saisp": {
     "window_hours": 18,
-    "active_alerts": [
-      {
-        "station_code": "JDGUARACY",
-        "station_name": "Posto Rio Tietê - Jd. Guaracy / Guarulhos",
-        "level": "EMERGENCIA",
-        "severity": 3,
-        "main_basin_river": true,
-        "time_brt": "23/12 14:57",
-        "timestamp_iso": "2026-12-23T14:57:44-03:00",
-        "message": "Posto Rio Tietê - Jd. Guaracy / Guarulhos recuou para o estado de EMERGÊNCIA as 12:40."
-      },
-      {
-        "station_code": "COUROSFORD",
-        "station_name": "Posto Ribeirão dos Couros - Ford / São B. do Campo em estado de ALERTA desde as 16:40.",
-        "level": "ALERTA",
-        "severity": 2,
-        "main_basin_river": false,
-        "time_brt": "23/12 16:52",
-        "timestamp_iso": "2026-12-23T16:52:22-03:00",
-        "message": "Posto Ribeirão dos Couros - Ford / São B. do Campo em estado de ALERTA desde as 16:40."
-      },
-      {
-        "station_code": "JDROMANO",
-        "station_name": "Posto Rio Tietê - Jardim Romano",
-        "level": "ATENCAO",
-        "severity": 1,
-        "main_basin_river": true,
-        "time_brt": "23/12 14:56",
-        "timestamp_iso": "2026-12-23T14:56:01-03:00",
-        "message": "Posto Rio Tietê - Jardim Romano recuou para o estado de ATENÇÃO as 08:10."
-      }
-    ],
-    "main_river_critical_count": 1,
-    "returned_to_normal_count": 3
+    "active_alerts": [],
+    "main_river_critical_count": 0,
+    "returned_to_normal_count": 0
   },
   "radar": {
     "host": "https://tilecache.rainviewer.com",
-    "generated": 1798079730,
+    "generated": 1798104040,
     "max_native_zoom": 7,
     "color_scheme": 2,
     "latest_frame": {
-      "time": 1798079400,
-      "time_brt": "23:30",
-      "path": "/v2/radar/e5eb38003246",
-      "tile_url": "https://tilecache.rainviewer.com/v2/radar/e5eb38003246/256/{z}/{x}/{y}/2/1_1.png"
+      "time": 1798104000,
+      "time_brt": "06:20",
+      "path": "/v2/radar/ee46179fba22",
+      "tile_url": "https://tilecache.rainviewer.com/v2/radar/ee46179fba22/256/{z}/{x}/{y}/2/1_1.png"
     },
     "frames": [
       {
-        "time": 1798076400,
-        "time_brt": "22:40",
-        "path": "/v2/radar/d59cf2b1a530",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/d59cf2b1a530/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798101000,
+        "time_brt": "05:30",
+        "path": "/v2/radar/d8d9ea54c94d",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/d8d9ea54c94d/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798077000,
-        "time_brt": "22:50",
-        "path": "/v2/radar/6943fa72e956",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/6943fa72e956/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798101600,
+        "time_brt": "05:40",
+        "path": "/v2/radar/24ac7ce30152",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/24ac7ce30152/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798077600,
-        "time_brt": "23:00",
-        "path": "/v2/radar/b78d822b520c",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/b78d822b520c/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798102200,
+        "time_brt": "05:50",
+        "path": "/v2/radar/c431aa07ff87",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/c431aa07ff87/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798078200,
-        "time_brt": "23:10",
-        "path": "/v2/radar/545ec3e0effd",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/545ec3e0effd/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798102800,
+        "time_brt": "06:00",
+        "path": "/v2/radar/e6d127d0b3db",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/e6d127d0b3db/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798078800,
-        "time_brt": "23:20",
-        "path": "/v2/radar/79adb2fb2244",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/79adb2fb2244/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798103400,
+        "time_brt": "06:10",
+        "path": "/v2/radar/6419dd92a59e",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/6419dd92a59e/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798079400,
-        "time_brt": "23:30",
-        "path": "/v2/radar/e5eb38003246",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/e5eb38003246/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798104000,
+        "time_brt": "06:20",
+        "path": "/v2/radar/ee46179fba22",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/ee46179fba22/256/{z}/{x}/{y}/2/1_1.png"
       }
     ]
   },
@@ -268,25 +239,26 @@
     "cge_sp": {
       "ok": true,
       "url": "https://www.cgesp.org/v3/alagamentos.jsp",
-      "checked_at_utc": "2026-12-24T02:35:45.966514+00:00",
+      "checked_at_utc": "2026-12-24T09:21:18.063148+00:00",
       "note": "0 ativo(s), 0 registro(s) hoje"
     },
     "open_meteo": {
       "ok": true,
       "url": "https://api.open-meteo.com/v1/forecast",
-      "checked_at_utc": "2026-12-24T02:35:45.966514+00:00",
+      "checked_at_utc": "2026-12-24T09:21:18.063148+00:00",
       "note": "4 regiões coletadas (fonte primária de chuva)"
     },
     "saisp": {
-      "ok": true,
+      "ok": false,
       "url": "https://www.saisp.br/geral/avisos.jsp",
-      "checked_at_utc": "2026-12-24T02:35:45.966514+00:00",
-      "note": "3 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
+      "checked_at_utc": "2026-12-24T09:21:18.063148+00:00",
+      "error": "HTTPSConnectionPool(host='www.saisp.br', port=443): Read timed out. (read timeout=15)",
+      "note": "Telemetria /geral/processo.jsp exige login (401); falha ao consultar avisos.jsp."
     },
     "rainviewer": {
       "ok": true,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
-      "checked_at_utc": "2026-12-24T02:35:45.966514+00:00",
+      "checked_at_utc": "2026-12-24T09:21:18.063148+00:00",
       "note": "6 frame(s) de radar disponíveis (maxNativeZoom=7)"
     }
   }
