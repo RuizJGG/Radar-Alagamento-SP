@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T21:00:00.446693+00:00",
-  "generated_at_brt": "25/12/2026 18:00",
-  "generated_at_brt_iso": "2026-12-25T18:00:00.446693-03:00",
+  "generated_at_utc": "2026-12-26T00:58:39.839627+00:00",
+  "generated_at_brt": "25/12/2026 21:58",
+  "generated_at_brt_iso": "2026-12-25T21:58:39.839627-03:00",
   "risk": {
     "level": "verde",
     "label": "Normal",
-    "summary": "Sem pontos ativos no CGE nas áreas monitoradas, rios principais normais e chuva fraca (máx. 0.8 mm/h em Guarulhos).",
+    "summary": "Sem pontos ativos no CGE nas áreas monitoradas, rios principais normais e chuva fraca (máx. 0.7 mm/h em Zona Leste).",
     "reasons": [
       "0 pontos ativos no CGE nas áreas monitoradas",
-      "chuva fraca (máx. 0.8 mm/h em Guarulhos)",
+      "chuva fraca (máx. 0.7 mm/h em Zona Leste)",
       "Rios principais da bacia sem alerta no SAISP"
     ],
     "metrics": {
-      "max_rain_1h_mm": 0.8,
-      "max_rain_1h_region": "Guarulhos",
-      "max_rain_3h_mm": 5.4,
-      "max_rain_3h_region": "Guarulhos",
+      "max_rain_1h_mm": 0.7,
+      "max_rain_1h_region": "Zona Leste",
+      "max_rain_3h_mm": 2.5,
+      "max_rain_3h_region": "Marginal Pinheiros",
       "saisp_main_river_alerts": 0
     }
   },
@@ -48,31 +48,31 @@
       "short_name": "Guarulhos",
       "lat": -23.4543,
       "lon": -46.5337,
-      "observed_at": "2026-12-25T18:00",
-      "temperature_c": 24.4,
-      "precip_current_15m_mm": 0.2,
-      "rain_1h_mm": 0.8,
-      "rain_3h_mm": 5.4,
+      "observed_at": "2026-12-25T21:45",
+      "temperature_c": 23.0,
+      "precip_current_15m_mm": 0.03,
+      "rain_1h_mm": 0.7,
+      "rain_3h_mm": 0.9,
       "intensity": "fraca",
-      "weather_code": 53,
-      "weather_label": "Garoa moderada",
+      "weather_code": 51,
+      "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
         {
-          "time": "15:00",
-          "mm": 0.0
-        },
-        {
-          "time": "16:00",
+          "time": "18:00",
           "mm": 0.2
         },
         {
-          "time": "17:00",
-          "mm": 4.4
+          "time": "19:00",
+          "mm": 0.1
         },
         {
-          "time": "18:00",
-          "mm": 0.8
+          "time": "20:00",
+          "mm": 0.1
+        },
+        {
+          "time": "21:00",
+          "mm": 0.7
         }
       ]
     },
@@ -82,30 +82,30 @@
       "short_name": "Marginal Tietê",
       "lat": -23.5162,
       "lon": -46.629,
-      "observed_at": "2026-12-25T18:00",
-      "temperature_c": 27.3,
-      "precip_current_15m_mm": 0.1,
+      "observed_at": "2026-12-25T21:45",
+      "temperature_c": 25.6,
+      "precip_current_15m_mm": 0.05,
       "rain_1h_mm": 0.4,
-      "rain_3h_mm": 3.5,
+      "rain_3h_mm": 1.5,
       "intensity": "sem_chuva",
       "weather_code": 51,
       "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
         {
-          "time": "15:00",
-          "mm": 0.0
-        },
-        {
-          "time": "16:00",
-          "mm": 1.7
-        },
-        {
-          "time": "17:00",
-          "mm": 1.4
-        },
-        {
           "time": "18:00",
+          "mm": 0.2
+        },
+        {
+          "time": "19:00",
+          "mm": 0.1
+        },
+        {
+          "time": "20:00",
+          "mm": 1.0
+        },
+        {
+          "time": "21:00",
           "mm": 0.4
         }
       ]
@@ -116,31 +116,31 @@
       "short_name": "Marginal Pinheiros",
       "lat": -23.575,
       "lon": -46.693,
-      "observed_at": "2026-12-25T18:00",
-      "temperature_c": 29.6,
+      "observed_at": "2026-12-25T21:45",
+      "temperature_c": 26.2,
       "precip_current_15m_mm": 0.05,
-      "rain_1h_mm": 0.2,
-      "rain_3h_mm": 3.4,
+      "rain_1h_mm": 0.3,
+      "rain_3h_mm": 2.5,
       "intensity": "sem_chuva",
       "weather_code": 51,
       "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
         {
-          "time": "15:00",
-          "mm": 0.0
+          "time": "18:00",
+          "mm": 0.3
         },
         {
-          "time": "16:00",
+          "time": "19:00",
+          "mm": 0.2
+        },
+        {
+          "time": "20:00",
           "mm": 2.0
         },
         {
-          "time": "17:00",
-          "mm": 1.2
-        },
-        {
-          "time": "18:00",
-          "mm": 0.2
+          "time": "21:00",
+          "mm": 0.3
         }
       ]
     },
@@ -150,31 +150,31 @@
       "short_name": "Zona Leste",
       "lat": -23.5405,
       "lon": -46.512,
-      "observed_at": "2026-12-25T18:00",
-      "temperature_c": 27.4,
-      "precip_current_15m_mm": 0.08,
-      "rain_1h_mm": 0.3,
-      "rain_3h_mm": 3.6,
-      "intensity": "sem_chuva",
-      "weather_code": 51,
-      "weather_label": "Garoa fraca",
-      "weather_icon": "drizzle",
+      "observed_at": "2026-12-25T21:45",
+      "temperature_c": 25.2,
+      "precip_current_15m_mm": 0.0,
+      "rain_1h_mm": 0.7,
+      "rain_3h_mm": 0.9,
+      "intensity": "fraca",
+      "weather_code": 1,
+      "weather_label": "Predomínio de sol",
+      "weather_icon": "partly_cloudy",
       "hourly_series": [
         {
-          "time": "15:00",
+          "time": "18:00",
+          "mm": 0.1
+        },
+        {
+          "time": "19:00",
           "mm": 0.0
         },
         {
-          "time": "16:00",
-          "mm": 0.5
+          "time": "20:00",
+          "mm": 0.2
         },
         {
-          "time": "17:00",
-          "mm": 2.8
-        },
-        {
-          "time": "18:00",
-          "mm": 0.3
+          "time": "21:00",
+          "mm": 0.7
         }
       ]
     }
@@ -187,51 +187,51 @@
   },
   "radar": {
     "host": "https://tilecache.rainviewer.com",
-    "generated": 1798232134,
+    "generated": 1798246528,
     "max_native_zoom": 7,
     "color_scheme": 2,
     "latest_frame": {
-      "time": 1798231800,
-      "time_brt": "17:50",
-      "path": "/v2/radar/5f6db4ed962b",
-      "tile_url": "https://tilecache.rainviewer.com/v2/radar/5f6db4ed962b/256/{z}/{x}/{y}/2/1_1.png"
+      "time": 1798246200,
+      "time_brt": "21:50",
+      "path": "/v2/radar/63b9a6bcb58e",
+      "tile_url": "https://tilecache.rainviewer.com/v2/radar/63b9a6bcb58e/256/{z}/{x}/{y}/2/1_1.png"
     },
     "frames": [
       {
-        "time": 1798228800,
-        "time_brt": "17:00",
-        "path": "/v2/radar/93d789b122c9",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/93d789b122c9/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798243200,
+        "time_brt": "21:00",
+        "path": "/v2/radar/952ddad22a65",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/952ddad22a65/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798229400,
-        "time_brt": "17:10",
-        "path": "/v2/radar/1a41cad30dd1",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/1a41cad30dd1/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798243800,
+        "time_brt": "21:10",
+        "path": "/v2/radar/4c6cb706a7b1",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/4c6cb706a7b1/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798230000,
-        "time_brt": "17:20",
-        "path": "/v2/radar/a0c31741b71d",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/a0c31741b71d/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798244400,
+        "time_brt": "21:20",
+        "path": "/v2/radar/f5d3aacbbfcc",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/f5d3aacbbfcc/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798230600,
-        "time_brt": "17:30",
-        "path": "/v2/radar/3777b9e820db",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/3777b9e820db/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798245000,
+        "time_brt": "21:30",
+        "path": "/v2/radar/c9949a738139",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/c9949a738139/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798231200,
-        "time_brt": "17:40",
-        "path": "/v2/radar/f756ed971c28",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/f756ed971c28/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798245600,
+        "time_brt": "21:40",
+        "path": "/v2/radar/056680b5ad1c",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/056680b5ad1c/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798231800,
-        "time_brt": "17:50",
-        "path": "/v2/radar/5f6db4ed962b",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/5f6db4ed962b/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798246200,
+        "time_brt": "21:50",
+        "path": "/v2/radar/63b9a6bcb58e",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/63b9a6bcb58e/256/{z}/{x}/{y}/2/1_1.png"
       }
     ]
   },
@@ -239,25 +239,25 @@
     "cge_sp": {
       "ok": true,
       "url": "https://www.cgesp.org/v3/alagamentos.jsp",
-      "checked_at_utc": "2026-12-25T21:00:00.446693+00:00",
+      "checked_at_utc": "2026-12-26T00:58:39.839627+00:00",
       "note": "0 ativo(s), 0 registro(s) hoje"
     },
     "open_meteo": {
       "ok": true,
       "url": "https://api.open-meteo.com/v1/forecast",
-      "checked_at_utc": "2026-12-25T21:00:00.446693+00:00",
+      "checked_at_utc": "2026-12-26T00:58:39.839627+00:00",
       "note": "4 regiões coletadas (fonte primária de chuva)"
     },
     "saisp": {
       "ok": true,
       "url": "https://www.saisp.br/geral/avisos.jsp",
-      "checked_at_utc": "2026-12-25T21:00:00.446693+00:00",
+      "checked_at_utc": "2026-12-26T00:58:39.839627+00:00",
       "note": "0 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
     },
     "rainviewer": {
       "ok": true,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
-      "checked_at_utc": "2026-12-25T21:00:00.446693+00:00",
+      "checked_at_utc": "2026-12-26T00:58:39.839627+00:00",
       "note": "6 frame(s) de radar disponíveis (maxNativeZoom=7)"
     }
   }
