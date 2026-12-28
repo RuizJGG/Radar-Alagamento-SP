@@ -1,45 +1,234 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-27T23:03:23.226581+00:00",
-  "generated_at_brt": "27/12/2026 20:03",
-  "generated_at_brt_iso": "2026-12-27T20:03:23.226581-03:00",
+  "generated_at_utc": "2026-12-28T02:49:46.588538+00:00",
+  "generated_at_brt": "27/12/2026 23:49",
+  "generated_at_brt_iso": "2026-12-27T23:49:46.588538-03:00",
   "risk": {
-    "level": "verde",
-    "label": "Normal",
-    "summary": "Sem pontos ativos no CGE nas áreas monitoradas, rios principais normais e chuva fraca (máx. 1.3 mm/h em Marginal Pinheiros).",
+    "level": "amarelo",
+    "label": "Atenção",
+    "summary": "1 ponto(s) intransitável(is) ativo(s) fora dos corredores monitorados.",
     "reasons": [
-      "0 pontos ativos no CGE nas áreas monitoradas",
-      "chuva fraca (máx. 1.3 mm/h em Marginal Pinheiros)",
-      "Rios principais da bacia sem alerta no SAISP"
+      "1 ponto(s) intransitável(is) ativo(s) fora dos corredores monitorados"
     ],
     "metrics": {
-      "max_rain_1h_mm": 1.3,
-      "max_rain_1h_region": "Marginal Pinheiros",
-      "max_rain_3h_mm": 10.5,
-      "max_rain_3h_region": "Marginal Pinheiros",
+      "max_rain_1h_mm": 0.2,
+      "max_rain_1h_region": "Zona Leste",
+      "max_rain_3h_mm": 2.0,
+      "max_rain_3h_region": "Zona Leste",
       "saisp_main_river_alerts": 0
     }
   },
   "cge": {
     "reference_date": "27/12/2026",
-    "empty_day": true,
+    "empty_day": false,
     "counts": {
-      "total_today": 0,
-      "active_total": 0,
-      "active_intransitavel": 0,
+      "total_today": 10,
+      "active_total": 1,
+      "active_intransitavel": 1,
       "active_transitavel": 0,
-      "inactive_total": 0,
+      "inactive_total": 9,
       "monitored_active_total": 0,
       "monitored_active_intransitavel": 0,
       "monitored_active_transitavel": 0
     },
     "official_summary": {
       "ativos_transitaveis": 0,
-      "ativos_intransitaveis": 0,
+      "ativos_intransitaveis": 1,
       "inativos_transitaveis": 0,
-      "inativos_intransitaveis": 0
+      "inativos_intransitaveis": 9
     },
-    "points": []
+    "points": [
+      {
+        "id": "dea012bf25",
+        "ativo": true,
+        "transitavel": false,
+        "status": "ativo_intransitavel",
+        "status_label": "Ativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Freguesia do Ó",
+        "via": "AV MIN PETRONIO PORTELA",
+        "sentido": "AMBOS",
+        "referencia": "R PROF JOAO MACHADO",
+        "inicio": "22:00",
+        "fim": "",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Norte",
+        "lat": -23.484776,
+        "lon": -46.695869,
+        "coord_precision": "geocoded"
+      },
+      {
+        "id": "8089280160",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "AV MARQ DE SAO VICENTE",
+        "sentido": "B FUNDA/LAPA",
+        "referencia": "PC PASCOAL MARTINS",
+        "inicio": "19:54",
+        "fim": "22:34",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.5204,
+        "lon": -46.6691,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "2b704a4743",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "AV MARQ DE SAO VICENTE",
+        "sentido": "LAPA/B FUNDA",
+        "referencia": "PC JOSE VIEIRA DE C. MESQUITA",
+        "inicio": "20:04",
+        "fim": "22:05",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.521,
+        "lon": -46.6745,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "8fc076a772",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Pirituba/Jaraguá",
+        "via": "AV GAL EDGAR FACO",
+        "sentido": "AMBOS",
+        "referencia": "PTE DO PIQUERI JOELMIR BETING",
+        "inicio": "20:17",
+        "fim": "21:59",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.508364,
+        "lon": -46.706083,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "d111a73f1b",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "MARGINAL TIETE CBAS CENTRAL",
+        "sentido": "CASTELO B/A SENNA",
+        "referencia": "1000",
+        "inicio": "20:32",
+        "fim": "21:22",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.522,
+        "lon": -46.703,
+        "coord_precision": "subprefeitura"
+      },
+      {
+        "id": "efbae21e52",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Freguesia do Ó",
+        "via": "AV OTAVIANO ALVES DE LIMA",
+        "sentido": "A SENNA/CASTELO B",
+        "referencia": "PTE DO PIQUERI JOELMIR BETING",
+        "inicio": "22:16",
+        "fim": "22:20",
+        "corredor_monitorado": true,
+        "corredor_tag": "Marginal Tietê",
+        "lat": -23.5091,
+        "lon": -46.7069,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "b8dfbc2425",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Casa Verde",
+        "via": "AV ORDEM E PROGRESSO",
+        "sentido": "AMBOS",
+        "referencia": "PC DEL AMOROSO NETO",
+        "inicio": "19:50",
+        "fim": "21:48",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Norte",
+        "lat": -23.5112,
+        "lon": -46.6672,
+        "coord_precision": "landmark"
+      },
+      {
+        "id": "e307342a8e",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Pirituba/Jaraguá",
+        "via": "AV GAL EDGAR FACO",
+        "sentido": "CENTRO/BAIRRO",
+        "referencia": "AC A PONTE DO PIQUERI",
+        "inicio": "20:02",
+        "fim": "21:24",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Norte",
+        "lat": -23.488,
+        "lon": -46.728,
+        "coord_precision": "subprefeitura"
+      },
+      {
+        "id": "79803d8693",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Norte",
+        "bairro": "Casa Verde",
+        "via": "AV ENG CAETANO ALVARES",
+        "sentido": "BAIRRO/CENTRO",
+        "referencia": "AV MANDAQUI (LIMAO)",
+        "inicio": "20:24",
+        "fim": "20:49",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Norte",
+        "lat": -23.506,
+        "lon": -46.656,
+        "coord_precision": "subprefeitura"
+      },
+      {
+        "id": "506933ea4b",
+        "ativo": false,
+        "transitavel": false,
+        "status": "inativo_intransitavel",
+        "status_label": "Inativo Intransitável",
+        "regiao": "Zona Oeste",
+        "bairro": "Lapa",
+        "via": "AV DR GASTAO VIDIGAL",
+        "sentido": "PINHEIROS/MARGINAL",
+        "referencia": "R JAGUARE MIRIM",
+        "inicio": "20:41",
+        "fim": "21:02",
+        "corredor_monitorado": false,
+        "corredor_tag": "Zona Oeste",
+        "lat": -23.522058,
+        "lon": -46.701902,
+        "coord_precision": "subprefeitura"
+      }
+    ]
   },
   "rain": [
     {
@@ -48,31 +237,31 @@
       "short_name": "Guarulhos",
       "lat": -23.4543,
       "lon": -46.5337,
-      "observed_at": "2026-12-27T20:00",
-      "temperature_c": 22.7,
-      "precip_current_15m_mm": 0.1,
-      "rain_1h_mm": 0.4,
-      "rain_3h_mm": 6.4,
+      "observed_at": "2026-12-27T23:45",
+      "temperature_c": 22.3,
+      "precip_current_15m_mm": 0.0,
+      "rain_1h_mm": 0.1,
+      "rain_3h_mm": 1.1,
       "intensity": "sem_chuva",
-      "weather_code": 51,
-      "weather_label": "Garoa fraca",
-      "weather_icon": "drizzle",
+      "weather_code": 3,
+      "weather_label": "Nublado",
+      "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "17:00",
-          "mm": 0.5
-        },
-        {
-          "time": "18:00",
-          "mm": 3.8
-        },
-        {
-          "time": "19:00",
-          "mm": 2.2
-        },
-        {
           "time": "20:00",
-          "mm": 0.4
+          "mm": 1.1
+        },
+        {
+          "time": "21:00",
+          "mm": 0.7
+        },
+        {
+          "time": "22:00",
+          "mm": 0.3
+        },
+        {
+          "time": "23:00",
+          "mm": 0.1
         }
       ]
     },
@@ -82,31 +271,31 @@
       "short_name": "Marginal Tietê",
       "lat": -23.5162,
       "lon": -46.629,
-      "observed_at": "2026-12-27T20:00",
-      "temperature_c": 23.4,
-      "precip_current_15m_mm": 0.23,
-      "rain_1h_mm": 0.9,
-      "rain_3h_mm": 8.8,
-      "intensity": "fraca",
-      "weather_code": 53,
-      "weather_label": "Garoa moderada",
+      "observed_at": "2026-12-27T23:45",
+      "temperature_c": 22.8,
+      "precip_current_15m_mm": 0.03,
+      "rain_1h_mm": 0.2,
+      "rain_3h_mm": 1.1,
+      "intensity": "sem_chuva",
+      "weather_code": 51,
+      "weather_label": "Garoa fraca",
       "weather_icon": "drizzle",
       "hourly_series": [
         {
-          "time": "17:00",
-          "mm": 0.3
-        },
-        {
-          "time": "18:00",
-          "mm": 4.2
-        },
-        {
-          "time": "19:00",
-          "mm": 3.7
-        },
-        {
           "time": "20:00",
-          "mm": 0.9
+          "mm": 1.1
+        },
+        {
+          "time": "21:00",
+          "mm": 0.4
+        },
+        {
+          "time": "22:00",
+          "mm": 0.5
+        },
+        {
+          "time": "23:00",
+          "mm": 0.2
         }
       ]
     },
@@ -116,31 +305,31 @@
       "short_name": "Marginal Pinheiros",
       "lat": -23.575,
       "lon": -46.693,
-      "observed_at": "2026-12-27T20:00",
-      "temperature_c": 23.8,
-      "precip_current_15m_mm": 0.33,
-      "rain_1h_mm": 1.3,
-      "rain_3h_mm": 10.5,
-      "intensity": "fraca",
-      "weather_code": 80,
-      "weather_label": "Pancadas fracas",
-      "weather_icon": "rain",
+      "observed_at": "2026-12-27T23:45",
+      "temperature_c": 22.8,
+      "precip_current_15m_mm": 0.03,
+      "rain_1h_mm": 0.2,
+      "rain_3h_mm": 0.9,
+      "intensity": "sem_chuva",
+      "weather_code": 51,
+      "weather_label": "Garoa fraca",
+      "weather_icon": "drizzle",
       "hourly_series": [
         {
-          "time": "17:00",
+          "time": "20:00",
+          "mm": 1.2
+        },
+        {
+          "time": "21:00",
           "mm": 0.4
         },
         {
-          "time": "18:00",
-          "mm": 6.6
+          "time": "22:00",
+          "mm": 0.3
         },
         {
-          "time": "19:00",
-          "mm": 2.6
-        },
-        {
-          "time": "20:00",
-          "mm": 1.3
+          "time": "23:00",
+          "mm": 0.2
         }
       ]
     },
@@ -150,99 +339,88 @@
       "short_name": "Zona Leste",
       "lat": -23.5405,
       "lon": -46.512,
-      "observed_at": "2026-12-27T20:00",
-      "temperature_c": 23.6,
-      "precip_current_15m_mm": 0.08,
-      "rain_1h_mm": 0.3,
-      "rain_3h_mm": 5.6,
+      "observed_at": "2026-12-27T23:45",
+      "temperature_c": 22.5,
+      "precip_current_15m_mm": 0.0,
+      "rain_1h_mm": 0.2,
+      "rain_3h_mm": 2.0,
       "intensity": "sem_chuva",
-      "weather_code": 51,
-      "weather_label": "Garoa fraca",
-      "weather_icon": "drizzle",
+      "weather_code": 3,
+      "weather_label": "Nublado",
+      "weather_icon": "cloudy",
       "hourly_series": [
         {
-          "time": "17:00",
-          "mm": 0.3
-        },
-        {
-          "time": "18:00",
-          "mm": 2.2
-        },
-        {
-          "time": "19:00",
-          "mm": 3.1
-        },
-        {
           "time": "20:00",
-          "mm": 0.3
+          "mm": 1.2
+        },
+        {
+          "time": "21:00",
+          "mm": 0.9
+        },
+        {
+          "time": "22:00",
+          "mm": 0.9
+        },
+        {
+          "time": "23:00",
+          "mm": 0.2
         }
       ]
     }
   ],
   "saisp": {
     "window_hours": 18,
-    "active_alerts": [
-      {
-        "station_code": "PERUS",
-        "station_name": "Córrego Perus Pç Inácio Dias (PMSP/PR-02) São Paulo",
-        "level": "ALERTA",
-        "severity": 2,
-        "main_basin_river": false,
-        "time_brt": "27/12 19:35",
-        "timestamp_iso": "2026-12-27T19:35:33-03:00",
-        "message": "Córrego Perus Pç Inácio Dias (PMSP/PR-02) São Paulo passou do estado de ATENCAO para o estado de ALERTA 27 DEZ 2026 19:30"
-      }
-    ],
+    "active_alerts": [],
     "main_river_critical_count": 0,
-    "returned_to_normal_count": 0
+    "returned_to_normal_count": 3
   },
   "radar": {
     "host": "https://tilecache.rainviewer.com",
-    "generated": 1798412425,
+    "generated": 1798425923,
     "max_native_zoom": 7,
     "color_scheme": 2,
     "latest_frame": {
-      "time": 1798412400,
-      "time_brt": "20:00",
-      "path": "/v2/radar/596203b0735b",
-      "tile_url": "https://tilecache.rainviewer.com/v2/radar/596203b0735b/256/{z}/{x}/{y}/2/1_1.png"
+      "time": 1798425600,
+      "time_brt": "23:40",
+      "path": "/v2/radar/15a406bbd336",
+      "tile_url": "https://tilecache.rainviewer.com/v2/radar/15a406bbd336/256/{z}/{x}/{y}/2/1_1.png"
     },
     "frames": [
       {
-        "time": 1798409400,
-        "time_brt": "19:10",
-        "path": "/v2/radar/5152bed690b2",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/5152bed690b2/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798422600,
+        "time_brt": "22:50",
+        "path": "/v2/radar/f61f75097f91",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/f61f75097f91/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798410000,
-        "time_brt": "19:20",
-        "path": "/v2/radar/fb468b528cd3",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/fb468b528cd3/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798423200,
+        "time_brt": "23:00",
+        "path": "/v2/radar/e71559585d0d",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/e71559585d0d/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798410600,
-        "time_brt": "19:30",
-        "path": "/v2/radar/a1362c5d86ab",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/a1362c5d86ab/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798423800,
+        "time_brt": "23:10",
+        "path": "/v2/radar/801161aa0d4e",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/801161aa0d4e/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798411200,
-        "time_brt": "19:40",
-        "path": "/v2/radar/cf48cddc7935",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/cf48cddc7935/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798424400,
+        "time_brt": "23:20",
+        "path": "/v2/radar/1f407d6af17e",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/1f407d6af17e/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798411800,
-        "time_brt": "19:50",
-        "path": "/v2/radar/45e6a1517cad",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/45e6a1517cad/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798425000,
+        "time_brt": "23:30",
+        "path": "/v2/radar/44ac22bbcf60",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/44ac22bbcf60/256/{z}/{x}/{y}/2/1_1.png"
       },
       {
-        "time": 1798412400,
-        "time_brt": "20:00",
-        "path": "/v2/radar/596203b0735b",
-        "tile_url": "https://tilecache.rainviewer.com/v2/radar/596203b0735b/256/{z}/{x}/{y}/2/1_1.png"
+        "time": 1798425600,
+        "time_brt": "23:40",
+        "path": "/v2/radar/15a406bbd336",
+        "tile_url": "https://tilecache.rainviewer.com/v2/radar/15a406bbd336/256/{z}/{x}/{y}/2/1_1.png"
       }
     ]
   },
@@ -250,25 +428,25 @@
     "cge_sp": {
       "ok": true,
       "url": "https://www.cgesp.org/v3/alagamentos.jsp",
-      "checked_at_utc": "2026-12-27T23:03:23.226581+00:00",
-      "note": "0 ativo(s), 0 registro(s) hoje"
+      "checked_at_utc": "2026-12-28T02:49:46.588538+00:00",
+      "note": "1 ativo(s), 10 registro(s) hoje"
     },
     "open_meteo": {
       "ok": true,
       "url": "https://api.open-meteo.com/v1/forecast",
-      "checked_at_utc": "2026-12-27T23:03:23.226581+00:00",
+      "checked_at_utc": "2026-12-28T02:49:46.588538+00:00",
       "note": "4 regiões coletadas (fonte primária de chuva)"
     },
     "saisp": {
       "ok": true,
       "url": "https://www.saisp.br/geral/avisos.jsp",
-      "checked_at_utc": "2026-12-27T23:03:23.226581+00:00",
-      "note": "1 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
+      "checked_at_utc": "2026-12-28T02:49:46.588538+00:00",
+      "note": "0 aviso(s) hidrológico(s) ativo(s) via avisos.jsp (telemetria /geral/processo.jsp exige login HTTP 401)"
     },
     "rainviewer": {
       "ok": true,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
-      "checked_at_utc": "2026-12-27T23:03:23.226581+00:00",
+      "checked_at_utc": "2026-12-28T02:49:46.588538+00:00",
       "note": "6 frame(s) de radar disponíveis (maxNativeZoom=7)"
     }
   }
